@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# uv
+.python-version
+
+# Environment
+.env
+*.env.local
+
+# Lambda build artifacts
+lambda/build/
+lambda/lambda_deployment.zip
+lambda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS
+*.pem
